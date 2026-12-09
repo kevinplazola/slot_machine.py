@@ -159,3 +159,10 @@ machine = SlotMachine(display, green, button)
 
 pause()
 ```
+Video:
+
+
+https://github.com/user-attachments/assets/4c5b823d-45dd-49af-a8ea-4d8878eaaaeb
+
+
+
